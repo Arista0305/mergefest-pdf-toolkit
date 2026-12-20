@@ -84,7 +84,6 @@ export default function PdfThumbnail({
       ref={ref}
       className={className ? `ptk-thumbnail ${className}` : "ptk-thumbnail"}
       style={{ width, height }}
-      role="img"
       aria-hidden={decorative || undefined}
       role={decorative ? undefined : "img"}
       aria-label={decorative ? undefined : (label ?? `Page ${number}`)}
