@@ -390,6 +390,7 @@ export default function App() {
                   fileName={open.notice.title}
                   initialPage={open.page}
                   onPageChange={(page) => rememberPage(open, page)}
+                  fillable={Boolean(open.notice.fillable)}
                 />
               ) : (
                 <p className="demo-empty">
